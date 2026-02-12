@@ -7,6 +7,67 @@
     <title>Sign Up</title>
 </head>
 <body>
-    
+    <div>
+        <header>
+            
+        </header>
+
+        <div>
+            <h2>
+                This is not a real online service! You know you need something
+                like this in your life to help you realize you deepest dreams.<br>
+                Sign up <em>now</em> to get started. <br><br>
+                
+                You know you want to.
+            </h2>
+            
+            <form id="signUpForm" action="">
+                <h3>
+                    Let's do this!
+                </h3>
+
+                <div class="form-row">
+                    <label for="first_name">
+                        FIRST NAME
+                        <input type="text" maxLength="25" placeholder="Thor" name="first_name" required>
+                    </label>
+                    <label for="last_name">
+                        LAST NAME
+                        <input type="text" maxLength="25" placeholder="Odinson" name="last_name" required>
+                    </label>
+                </div>
+
+                <div class="form-row">
+                    <label for="email">
+                        EMAIL
+                        <input type="email" placeholder="sample@gmail.com" name="email" required>
+                    </label>
+                    <label for="phone_number">
+                        PHONE NUMBER
+                        <input type="tel" placeholder="012-3456-6789" pattern="[0-9]{3}-[0-9]{4}-[0-9]{4}" name="phone_number" required>
+                    </label>
+                </div>
+
+                <div class="form-row">
+                    <label for="password">
+                        PASSWORD
+                        <input type="password" minLength="8" maxLength="25" name="password" placeholder="Enter password" required>
+                    </label>
+                    <label for="confirm_password">
+                        CONFIRM PASSWORD
+                        <input type="password" minLength="8" maxLength="25" name="confirm_password" placeholder="Confirm password" required>
+                    </label>
+                </div>
+            </form>
+
+            <button type="submit" form="signUpForm">
+                Create Account
+            </button>
+
+            <p>
+                Already have an account? <a href="">Log in</a>
+            </p>
+        </div>
+    </div>
 </body>
 </html>
